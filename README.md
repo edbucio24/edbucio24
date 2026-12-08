@@ -1,5 +1,5 @@
 ## Edwin Bucio
-
+I'm a computer science student at Washington State University who is passionate about building software, solving problems, and learning new technologies. I enjoy working on projects that challenge me to develop my programming and software engineering skills.
 <!--
 **edbucio24/edbucio24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

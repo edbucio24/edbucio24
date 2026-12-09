@@ -1,7 +1,7 @@
 ## Edwin Bucio
 I'm a computer science student at Washington State University who is passionate about building software, solving problems, and learning new technologies. 
 
-I'm particularly interested in designing and developing scalable, high-performance software. I enjoy exploring how systems can efficiently handle large amounts of data, optimize performance, and remain reliable as they grow. I'm always looking to expand my knowledge of software architecture, distributed systems, and backend development while building practical projects that solve real-world problems.
+I'm particularly interested in designing and developing scalable, high-performance software. I'm always looking to expand my knowledge of software architecture, distributed systems, and backend development while building practical projects that solve real-world problems.
 
 ### Tech Stack
 ![My Skills](https://skillicons.dev/icons?i=py,mongodb,c)

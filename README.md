@@ -3,12 +3,9 @@ I'm a computer science student at Washington State University who is passionate 
 
 I'm particularly interested in designing and developing scalable, high-performance software. I enjoy exploring how systems can efficiently handle large amounts of data, optimize performance, and remain reliable as they grow. I'm always looking to expand my knowledge of software architecture, distributed systems, and backend development while building practical projects that solve real-world problems.
 
-### Languages
-![Python](https://shields.io)
-![C](https://shields.io)
+### Tech Stack
+[![My Skills](https://skillicons.dev)](https://skillicons.dev)
 
-### Databases
-![MongoDB](https://shields.io)
 
 
 

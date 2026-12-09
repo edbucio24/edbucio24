@@ -11,6 +11,7 @@ I'm particularly interested in designing and developing scalable, high-performan
 ![MongoDB](https://shields.io)
 
 
+
 [edbucio24@gmail.com](mailto:edbucio24@gmail.com)
 <!--
 **edbucio24/edbucio24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

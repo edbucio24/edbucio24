@@ -4,7 +4,7 @@ I'm a computer science student at Washington State University who is passionate 
 I'm particularly interested in designing and developing scalable, high-performance software. I'm always looking to expand my knowledge of software architecture, distributed systems, and backend development while building practical projects that solve real-world problems.
 
 ### Tech Stack
-![My Skills](https://skillicons.dev/icons?i=py,mongodb,c)
+![My Skills](https://skillicons.dev/icons?i=py,mongodb,c,c#)
 
 
 
